@@ -577,7 +577,14 @@ var _hmt = _hmt || [];
 
 
 
-
+  <script>
+    fetch('https://100-njuer-org.pages.dev/api/visit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      // 改用 window.location.href 发送完整网址（包含域名和路径）
+      body: JSON.stringify({ page: window.location.href })
+    }).catch(() => {});
+  </script>
 </body>
 
 </html>
